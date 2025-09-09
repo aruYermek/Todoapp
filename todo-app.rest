@@ -1,0 +1,47 @@
+### get /
+GET http://127.0.0.1:5000/
+
+### register
+POST http://127.0.0.1:5000/auth/register
+Content-Type: application/json
+
+{
+    "username": "qwer@gmail.com",
+    "password": "123456"
+}
+
+### login
+
+POST http://127.0.0.1:5000/auth/login
+Content-Type: application/json
+
+{
+    "username": "qwer@gmail.com",
+    "password": "123456"
+}
+
+### get todos
+GET http://127.0.0.1:5000/todos
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzU3NDEzNzEzLCJleHAiOjE3NTc1MDAxMTN9.zZE33bPDbnaS_oeYKfepgz-Ym28PIl9MzqfbygyUEiU
+
+### create todos
+POST http://127.0.0.1:5000/todos
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzU3NDEzNzEzLCJleHAiOjE3NTc1MDAxMTN9.zZE33bPDbnaS_oeYKfepgz-Ym28PIl9MzqfbygyUEiU
+Content-Type: application/json
+
+{
+    "task":"Finish coding"
+}
+
+### change todos
+PUT http://127.0.0.1:5000/todos/2?page=4
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzU3NDEzNzEzLCJleHAiOjE3NTc1MDAxMTN9.zZE33bPDbnaS_oeYKfepgz-Ym28PIl9MzqfbygyUEiU
+Content-Type: application/json
+
+{
+    "completed":1
+}
+
+### delete todos
+DELETE http://127.0.0.1:5000/todos/2
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzU3NDEzNzEzLCJleHAiOjE3NTc1MDAxMTN9.zZE33bPDbnaS_oeYKfepgz-Ym28PIl9MzqfbygyUEiU
